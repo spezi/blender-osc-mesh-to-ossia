@@ -1,7 +1,3 @@
-Here is the English translation:
-
----
-
 # Blender OSC Mesh Transform Sync
 
 Blender add-on for sending mesh transform parameters via OSC (Open Sound Control).
@@ -75,4 +71,4 @@ Transform parameters are sent directly without axis transformation:
 
 GPL v3
 
----
+
